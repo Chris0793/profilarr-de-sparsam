@@ -1,0 +1,15 @@
+{
+  "name": "de-sparsam",
+  "version": "1.0.0",
+  "description": "Deutsche Qualitätsprofile bis 720p, 1080p und 2160p, HEVC bevorzugt; keine Kinoaufnahmen.",
+  "arr_types": [
+    "radarr",
+    "sonarr"
+  ],
+  "dependencies": {
+    "https://github.com/Dictionarry-Hub/schema": "1.1.0"
+  },
+  "profilarr": {
+    "minimum_version": "2.0.0"
+  }
+}
